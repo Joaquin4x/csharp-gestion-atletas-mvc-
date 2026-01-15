@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="CasoUso\PaisesCU\" />
+    <Folder Include="Excepciones\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Librebria.Compartido\Obligatorio.Compartido.csproj" />
+    <ProjectReference Include="..\Libreria.LogicaNegocio\Obligatorio.LogicaNegocio.csproj" />
+  </ItemGroup>
+
+</Project>
